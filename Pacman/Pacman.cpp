@@ -7,6 +7,8 @@ int Menu();
 void Napoveda();
 void Statistiky();
 void Hra();
+int Menu_Statistiky();
+int Menu_Hra();
 
 
 int main()
@@ -26,7 +28,7 @@ int main()
 	return 0;
 }
 
-void gotoxy(int x, int y)
+void gotoxy(int x, int y)  //funkce pro nastaveni souradnic kurzoru na obrazovce
 {
 	COORD bod;
 	bod.X = x;
@@ -35,7 +37,7 @@ void gotoxy(int x, int y)
 	SetConsoleCursorPosition(cnsl, bod);
 }
 
-void Napis()
+void Napis()  
 {
 	int x = 6, y = 12;
 	gotoxy(x, y);
@@ -60,7 +62,7 @@ void Napis()
 	printf("PPP    AAA           AAA    CCCCCC   MMM        MMM   AAA           AAA   NNN      NNNNN");
 }
 
-void Uvod_obrazovka()
+void Uvod_obrazovka()  //vypise napis + progressbar
 {
 	int x = 31, y = 25;
 	Napis();
@@ -139,7 +141,87 @@ void Napoveda()
 }
 
 void Statistiky()
-{}
+{
+	int volba;
+	volba = Menu_Statistiky();
+	if(volba == 1){} 
+	else if(volba == 2){} 
+	else if(volba == 3){} 
+	else {} 
+}
 
 void Hra()
-{}
+{
+	int volba, x = 30, y = 15;
+	char jmeno[20];
+	gotoxy(x, y);
+	printf("Zadej sve jmeno (max. 20 znaku): ");
+	scanf_s("%s", jmeno, 20);
+	system("cls");
+	printf("%s", jmeno);
+	volba = Menu_Hra();
+	if (volba == 1){}
+	else if (volba == 2){}
+	else if (volba == 3){}
+	else {}
+}
+
+int Menu_Statistiky()
+{
+	int x, y, volba;
+	do
+	{
+		system("cls");
+		x = 40; y = 13;
+		gotoxy(x, y);
+		printf("Menu: ");
+		y++;
+		gotoxy(x, y);
+		printf("1. Statistiky 1. mapy");
+		y++;
+		gotoxy(x, y);
+		printf("2. Statistiky 2. mapy");
+		y++;
+		gotoxy(x, y);
+		printf("3. Statistiky 3. mapy");
+		y++;
+		gotoxy(x, y);
+		printf("4. Statistiky 4. mapy");
+		y++;
+		gotoxy(x, y);
+		printf("Zadejte volbu: ");
+		scanf_s("%d", &volba);
+	} while (volba < 1 || volba > 4);
+	system("cls");
+	return volba;
+}
+
+int Menu_Hra()
+{
+	int x, y, volba;
+	do
+	{
+		system("cls");
+		x = 40; y = 13;
+		gotoxy(x, y);
+		printf("Menu: ");
+		y++;
+		gotoxy(x, y);
+		printf("1. 1.level");
+		y++;
+		gotoxy(x, y);
+		printf("2. 2.level");
+		y++;
+		gotoxy(x, y);
+		printf("3. 3.level");
+		y++;
+		gotoxy(x, y);
+		printf("4. 4.level");
+		y++;
+		gotoxy(x, y);
+		printf("Zadejte volbu: ");
+		scanf_s("%d", &volba);
+	} while (volba < 1 || volba > 4);
+	system("cls");
+	return volba;
+}
