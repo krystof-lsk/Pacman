@@ -3,7 +3,7 @@
 #
 
 # Přidejte zdrojový kód ke spustitelnému souboru tohoto projektu.
-add_executable (Pacman "Pacman.cpp" "Pacman.h")
+add_executable (Pacman "Pacman.cpp" "Pacman.h" "Menu.cpp" "Menu.h" "Pozicovani.cpp" "Pozicovani.h" "knihovny.h" "Statistiky.cpp" "Statistiky.h" "Hra.cpp" "Hra.h")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Pacman PROPERTY CXX_STANDARD 20)

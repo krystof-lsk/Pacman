@@ -3,9 +3,12 @@
 
 #pragma once
 
-#include <iostream>
-#include<conio.h>
-#include<windows.h>
-#include<time.h>
+#include "Menu.h"
+#include "Pozicovani.h"
+#include "knihovny.h"
+
+#define VYSKA 25
+#define SIRKA 65
+#define SIRKA_POLE 128
 
 // TODO: Zde odkažte na dodatečné hlavičky, které program vyžaduje.
