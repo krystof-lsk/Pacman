@@ -128,12 +128,6 @@ void NactiVysledky(int level)
 		printf("%2d. %-20s %d bodu\n", i + 1, jmena2[i], skore2[i]);
 	}
 
-	if (pocet == 0)
-	{
-		gotoxy(30, 15);
-		printf("Zatim nejsou ulozeny zadne vysledky.\n");
-	}
-
 	gotoxy(35, 25);
 	system("pause");
 }
