@@ -41,10 +41,10 @@ void Uvod_obrazovka()  //vypise napis + progressbar
 	}
 }
 
-enum vyber Menu()
+vyber Menu()
 {
 	int x, y;
-	enum vyber volba;
+	vyber volba;
 	do
 	{
 		system("cls");
@@ -76,10 +76,7 @@ void Napoveda()
 {
 	int x = 15, y = 5;
 	gotoxy(x, y);
-	printf("Hra obsahuje 4 urovne = mapy - kazda uroven obsahuje o 1 ducha vice.");
-	y++; x = 24;
-	gotoxy(x, y);
-	printf("Tedy 1. uroven = 1 duch ... 4. uroven = 4 duchove.");
+	printf("Hra obsahuje 3 urovne = mapy - v tezsi urovni se duch zrychluje.");
 	y = y + 3; x = 10;
 	gotoxy(x, y);
 	printf("Pacman se pohybuje pomoci smerovych sipkovych klaves, ktere jsou na klavesnici.");
@@ -91,7 +88,7 @@ void Napoveda()
 	printf("Pokud narazi do zdi stoji, jinak jede tam kam ho nasmerujeme.");
 	y = y + 3; x = 20;
 	gotoxy(x, y);
-	printf("Cilem hry je sebrat vsechny body na mape a vyhnout se duchum.");
+	printf("Cilem hry je sebrat vsechny body na mape a vyhnout se duchovi.");
 	y++; x = 21;
 	gotoxy(x, y);
 	printf("Pokud se Pacman s duchem srazi a uz nema zivoty, hra konci.");
@@ -102,90 +99,4 @@ void Napoveda()
 	x = 36;
 	gotoxy(x, y);
 	system("pause");
-}
-
-void Statistiky()
-{
-	int volba;
-	volba = Menu_Statistiky();
-	if (volba == 1) {}
-	else if (volba == 2) {}
-	else if (volba == 3) {}
-	else {}
-}
-
-void Hra()
-{
-	int volba, x = 30, y = 15;
-	char jmeno[20];
-	gotoxy(x, y);
-	printf("Zadej sve jmeno (max. 20 znaku): ");
-	scanf_s("%s", jmeno, 20);
-	system("cls");
-	printf("%s", jmeno);
-	volba = Menu_Hra();
-	if (volba == 1) {}
-	else if (volba == 2) {}
-	else if (volba == 3) {}
-	else {}
-}
-
-int Menu_Statistiky()
-{
-	int x, y, volba;
-	do
-	{
-		system("cls");
-		x = 40; y = 13;
-		gotoxy(x, y);
-		printf("Menu: ");
-		y++;
-		gotoxy(x, y);
-		printf("1. Statistiky 1. mapy");
-		y++;
-		gotoxy(x, y);
-		printf("2. Statistiky 2. mapy");
-		y++;
-		gotoxy(x, y);
-		printf("3. Statistiky 3. mapy");
-		y++;
-		gotoxy(x, y);
-		printf("4. Statistiky 4. mapy");
-		y++;
-		gotoxy(x, y);
-		printf("Zadejte volbu: ");
-		scanf_s("%d", &volba);
-	} while (volba < 1 || volba > 4);
-	system("cls");
-	return volba;
-}
-
-int Menu_Hra()
-{
-	int x, y, volba;
-	do
-	{
-		system("cls");
-		x = 40; y = 13;
-		gotoxy(x, y);
-		printf("Menu: ");
-		y++;
-		gotoxy(x, y);
-		printf("1. 1.level");
-		y++;
-		gotoxy(x, y);
-		printf("2. 2.level");
-		y++;
-		gotoxy(x, y);
-		printf("3. 3.level");
-		y++;
-		gotoxy(x, y);
-		printf("4. 4.level");
-		y++;
-		gotoxy(x, y);
-		printf("Zadejte volbu: ");
-		scanf_s("%d", &volba);
-	} while (volba < 1 || volba > 4);
-	system("cls");
-	return volba;
 }

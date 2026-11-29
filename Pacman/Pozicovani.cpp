@@ -1,10 +1,8 @@
 #include "Pozicovani.h"
 
-void gotoxy(int x, int y)  //funkce pro nastaveni souradnic kurzoru na obrazovce
+void gotoxy(int x, int y)
 {
-	COORD bod;
-	bod.X = x;
-	bod.Y = y;
-	HANDLE cnsl = GetStdHandle(STD_OUTPUT_HANDLE);
-	SetConsoleCursorPosition(cnsl, bod);
+    COORD bod;
+    bod.X = x; bod.Y = y;
+    SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), bod);
 }
